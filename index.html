@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Amjad Chowdhury — Accounting graduate, Excel modeling, financial analysis, and AI model evaluation.">
+<title>Amjad Chowdhury | Accounting & Finance</title>
+<style>
+:root{--navy:#10243a;--navy2:#183651;--blue:#3e78a8;--ink:#172635;--muted:#647487;--line:#dce4eb;--paper:#f5f8fb;--white:#fff;--accent:#d7e9f7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:800;letter-spacing:-.04em;color:var(--navy);text-decoration:none;font-size:1.08rem}
+.navlinks{display:flex;gap:22px;align-items:center}
+.navlinks a{text-decoration:none;color:#526274;font-size:.9rem;font-weight:600}
+.navlinks a:hover{color:var(--blue)}
+.menu{display:none}
+.hero{background:linear-gradient(120deg,var(--navy),#183b59);color:white;padding:94px 0 88px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-100px;top:-160px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
+.hero-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:50px;align-items:center;position:relative;z-index:1}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800;color:#a9c9e2}
+h1{font-size:clamp(2.8rem,6vw,5rem);line-height:1.04;letter-spacing:-.06em;margin:14px 0 20px}
+.hero p{font-size:1.13rem;max-width:680px;color:#d8e5ef;margin:0 0 28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:750;font-size:.92rem;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-outline{border:1px solid rgba(255,255,255,.45);color:#fff}
+.hero-card{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);padding:24px;border-radius:16px;backdrop-filter:blur(8px)}
+.hero-card small{display:block;color:#b8d1e4;text-transform:uppercase;letter-spacing:.12em;font-size:.7rem;font-weight:800}
+.hero-card strong{display:block;font-size:1.12rem;margin:6px 0 16px}
+.hero-card .stat{border-top:1px solid rgba(255,255,255,.16);padding-top:13px;margin-top:13px;color:#e0ebf3;font-size:.9rem}
+section{padding:78px 0;scroll-margin-top:78px}
+.section-head{max-width:700px;margin-bottom:32px}
+.kicker{color:var(--blue);font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;font-weight:850}
+h2{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.045em;line-height:1.12;color:var(--navy);margin:8px 0 12px}
+.lead{color:var(--muted);font-size:1.03rem;margin:0}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+.panel p{margin:0;color:#536477}
+.info-list{display:grid;gap:14px}
+.info-row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.info-row:last-child{border:0;padding-bottom:0}
+.info-row span:first-child{color:var(--muted)}
+.info-row strong{text-align:right;color:var(--navy)}
+.timeline{display:grid;gap:18px}
+.role{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;display:grid;grid-template-columns:1fr auto;gap:12px}
+.role h3,.project h3{margin:0;color:var(--navy);font-size:1.15rem}
+.role .company{font-weight:700;color:var(--blue);margin-top:3px}
+.role .meta{color:var(--muted);font-size:.88rem;text-align:right}
+ul.clean{padding-left:19px;margin:15px 0 0;color:#536477}
+ul.clean li{margin:7px 0;padding-left:3px}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.project{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px;display:flex;flex-direction:column;min-height:245px}
+.project .tag{align-self:flex-start;background:#edf4fa;color:#315f83;border-radius:999px;padding:5px 10px;font-size:.72rem;font-weight:800;margin-bottom:16px}
+.project p{color:#5a6a7b;margin:10px 0 0}
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.skill{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+.skill h3{margin:0 0 12px;color:var(--navy);font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#f0f4f8;border:1px solid #e3eaf0;border-radius:7px;padding:6px 10px;font-size:.83rem;color:#42566a}
+.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cert{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+.cert h3{font-size:1rem;color:var(--navy);margin:0 0 7px}
+.cert p{margin:0;color:var(--muted);font-size:.9rem}
+.contact{background:var(--navy);color:#fff;padding:68px 0}
+.contact h2{color:#fff}
+.contact p{color:#d4e1eb;max-width:620px}
+.contact-row{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer{padding:22px 0;color:#778696;font-size:.84rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){
+ .nav{height:auto;min-height:66px;align-items:flex-start;padding:18px 0;flex-direction:column}
+ .navlinks{gap:14px;flex-wrap:wrap}
+ .navlinks a{font-size:.82rem}
+ .hero{padding:68px 0}
+ .hero-grid,.about-grid{grid-template-columns:1fr}
+ .hero-card{max-width:420px}
+ section{padding:58px 0}
+ .project-grid,.skills-grid,.cert-grid{grid-template-columns:1fr}
+ .role{grid-template-columns:1fr}
+ .role .meta{text-align:left}
+}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="#home">AMJAD CHOWDHURY</a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#volunteer">Volunteer</a><a href="#projects">Projects</a>
+      <a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Accounting · Finance · Data & AI</div>
+      <h1>Amjad<br>Chowdhury</h1>
+      <p>Accounting graduate from Temple University’s Fox School of Business with experience supporting financial recordkeeping, payroll coordination, Excel-based financial modeling, and AI model evaluation.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#projects">Explore my work</a>
+        <a class="btn btn-outline" href="resume.pdf" download>Download resume</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <small>Professional focus</small>
+      <strong>Accounting & Financial Analysis</strong>
+      <div class="stat">Based in Philadelphia, Pennsylvania</div>
+      <div class="stat">BBA in Accounting · May 2026</div>
+      <div class="stat">Excel modeling · Financial reporting · AI evaluation</div>
+    </aside>
+  </div>
+</section>
+<section id="about">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">01 / About</div><h2>Building a foundation in accounting and analysis.</h2><p class="lead">My background combines accounting coursework, hands-on business experience, and analytical project work.</p></div>
+    <div class="about-grid">
+      <div class="panel"><p>I graduated from Temple University’s Fox School of Business with a Bachelor of Business Administration in Accounting. Through my work at Al-Sham Restaurant, I supported daily sales recordkeeping, employee payment records, and shift operations. More recently, at Handshake AI, I evaluated AI-generated outputs using structured quality rubrics and written feedback. My academic work included financial statement preparation, budgeting, spreadsheet modeling, accounting transaction analysis, and database queries using Microsoft Access.</p><br><p>I’m interested in opportunities where I can apply my accounting knowledge, attention to detail, Excel skills, and analytical thinking while continuing to develop professionally.</p></div>
+      <div class="panel info-list">
+        <div class="info-row"><span>Education</span><strong>Temple University</strong></div>
+        <div class="info-row"><span>Degree</span><strong>BBA, Accounting</strong></div>
+        <div class="info-row"><span>Graduated</span><strong>May 2026</strong></div>
+        <div class="info-row"><span>Location</span><strong>Philadelphia, PA</strong></div>
+        <div class="info-row"><span>Email</span><strong><a href="mailto:amjadchowdhury12@gmail.com">amjadchowdhury12@gmail.com</a></strong></div>
+        <div class="info-row"><span>Phone</span><strong><a href="tel:+12675309248">267-530-9248</a></strong></div>
+        <div class="info-row"><span>LinkedIn</span><strong><a href="https://www.linkedin.com/in/amjad-chowdhury-203111294/" target="_blank" rel="noopener noreferrer">View profile ↗</a></strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="experience" style="background:#edf2f6">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">02 / Experience</div><h2>Professional experience</h2><p class="lead">Experience across accounting support, business operations, and AI quality evaluation.</p></div>
+    <div class="timeline">
+      <article class="role">
+        <div><h3>AI Model Evaluation Specialist</h3><div class="company">Handshake AI</div><ul class="clean">
+          <li>Evaluated and ranked AI model outputs across multiple task formats to assess accuracy, clarity, and adherence to instructions.</li>
+          <li>Applied structured quality rubrics and provided detailed written feedback to evaluate model responses across diverse data formats.</li>
+          <li>Conducted multi-format data annotation and quality assurance checks to support AI model training and improve output quality.</li>
+        </ul></div>
+        <div class="meta">Remote<br>Jul 2026 – Nov 2026</div>
+      </article>
+      <article class="role">
+        <div><h3>Accounting Assistant & Shift Supervisor</h3><div class="company">Al-Sham Restaurant</div><ul class="clean">
+          <li>Recorded and tracked daily restaurant sales transactions, including cash and credit card payments, while maintaining organized and accurate financial records.</li>
+          <li>Managed weekly employee payments, maintained payment records, and coordinated payroll activities to support timely and accurate compensation.</li>
+          <li>Supervised staff throughout assigned shifts, coordinated daily responsibilities, and supported restaurant operations to maintain smooth workflow.</li>
+        </ul></div>
+        <div class="meta">Philadelphia, PA<br>Feb 2020 – Apr 2026</div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="volunteer" style="background:#edf2f6">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">03 / Additional experience</div><h2>Volunteer experience</h2><p class="lead">Community fundraising and customer engagement.</p></div>
+    <div class="timeline">
+      <article class="role">
+        <div><h3>Sales Representative</h3><div class="company">World’s Finest Chocolates · Fundraiser</div><ul class="clean">
+          <li>Sold fundraising products and engaged with customers to support personal graduation expenses.</li>
+          <li>Used product knowledge and communication skills to build rapport and provide a positive customer experience.</li>
+        </ul></div>
+        <div class="meta">Sep 2021 – Jun 2022<br>10 months</div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">04 / Selected work</div><h2>Projects & applied learning</h2><p class="lead">Examples of accounting analysis, spreadsheet modeling, and research completed through coursework and professional development.</p></div>
+    <div class="project-grid">
+      <article class="project"><span class="tag">Excel · Financial Modeling</span><h3>Spreadsheet Modeling in Excel — Advanced Section</h3><p>Built financial models for business scenarios, including expansion planning and retirement savings. Applied PivotTables, SUMIFS, COUNTIFS, INDEX-MATCH, Goal Seek, Data Tables, and Solver.</p></article>
+      <article class="project"><span class="tag">Accounting · SEC 10-K</span><h3>Accounting Transaction Analysis — Apple Inc.</h3><p>Analyzed a transaction using Apple Inc. SEC 10-K filings, identified accounting treatment and financial statement impacts under U.S. GAAP, prepared journal entries, and compared IFRS treatment differences.</p></article>
+      <article class="project"><span class="tag">Research · Artificial Intelligence</span><h3>Generative AI vs. Traditional AI</h3><p>Compared machine learning and generative AI applications in business. Researched supervised learning, GANs, VAEs, diffusion models, GPT architecture, AI hallucinations, and mitigation methods.</p></article>
+      <article class="project"><span class="tag">Microsoft Access · Database</span><h3>Employee Database Project</h3><p>Created an employee database using Microsoft Access, developing queries, forms, and reports to organize information and retrieve relevant records.</p></article>
+    </div>
+  </div>
+</section>
+<section id="skills" style="background:#edf2f6">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">05 / Capabilities</div><h2>Skills & tools</h2><p class="lead">Accounting fundamentals, spreadsheet tools, and collaborative problem-solving.</p></div>
+    <div class="skills-grid">
+      <div class="skill"><h3>Accounting & Finance</h3><div class="chips"><span class="chip">Financial Reporting</span><span class="chip">Budgeting</span><span class="chip">Cost Accounting</span><span class="chip">GAAP</span><span class="chip">Journal Entries</span><span class="chip">SEC 10-K Analysis</span><span class="chip">IFRS Basics</span><span class="chip">Data Analysis</span></div></div>
+      <div class="skill"><h3>Microsoft Excel</h3><div class="chips"><span class="chip">PivotTables</span><span class="chip">SUMIFS</span><span class="chip">COUNTIFS</span><span class="chip">INDEX-MATCH</span><span class="chip">XLOOKUP</span><span class="chip">VLOOKUP</span><span class="chip">IF Statements</span><span class="chip">Solver</span></div></div>
+      <div class="skill"><h3>Accounting Coursework</h3><div class="chips"><span class="chip">Financial & Managerial Accounting</span><span class="chip">Intermediate Accounting I & II</span><span class="chip">Cost Accounting</span><span class="chip">Auditing</span><span class="chip">Federal Taxes</span><span class="chip">Accounting Information Systems</span><span class="chip">Accounting Analytics</span><span class="chip">Business Communications</span></div></div>
+      <div class="skill"><h3>Software</h3><div class="chips"><span class="chip">Microsoft Excel</span><span class="chip">Microsoft Word</span><span class="chip">Microsoft PowerPoint</span></div></div>
+      <div class="skill"><h3>Professional Skills</h3><div class="chips"><span class="chip">Problem Solving</span><span class="chip">Attention to Detail</span><span class="chip">Leadership</span><span class="chip">Team Collaboration</span><span class="chip">Communication</span><span class="chip">Analytical Thinking</span></div></div>
+    </div>
+  </div>
+</section>
+<section id="certifications">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">06 / Professional development</div><h2>Certifications</h2><p class="lead">Additional training in financial statements and Excel-based budgeting.</p></div>
+    <div class="cert-grid">
+      <article class="cert"><h3>Spreadsheet Modeling in Excel — Advanced Section</h3><p>Harvard Business Publishing · Jun 2025</p><p style="margin-top:10px">Applied PivotTables, SUMIFS, COUNTIFS, INDEX-MATCH, Goal Seek, Data Tables, Solver, Monte Carlo Simulation, and three-dimensional formulas in financial modeling exercises.</p></article>
+      <article class="cert"><h3>Spreadsheet Modeling in Excel — Introductory Section</h3><p>Harvard Business Publishing · Feb 2025</p><p style="margin-top:10px">Practiced financial data entry, accounting formulas, budgeting, charts, conditional formatting, and scenario analysis.</p></article>
+      <article class="cert"><h3>Create a Financial Statement using Microsoft Excel</h3><p>Coursera Project Network · Dec 2024</p><p>Credential ID: SGZKJE9RO99H</p><p style="margin-top:10px">Created transaction records, a Profit and Loss statement, and a Balance Sheet.</p></article>
+      <article class="cert"><h3>Creating a Budget with Microsoft Excel</h3><p>Coursera Project Network · Dec 2024</p><p>Credential ID: XKLV40WYN0SA</p><p style="margin-top:10px">Designed a budget template with formulas, charts, and conditional formatting.</p></article>
+      <article class="cert"><h3>Using Basic Formulas and Functions in Microsoft Excel</h3><p>Coursera Project Network · Dec 2024</p><p>Credential ID: COMBQZ8QMMDU</p><p style="margin-top:10px">Practiced Excel calculations and functions including SUM and SUMIF.</p></article>
+      <article class="cert"><h3>Generative AI vs. Traditional AI</h3><p>LinkedIn Learning Community · Dec 2025</p><p>Credential ID: c8de11688f16b4f721d5da8d06ebb7e93c2ff9a5f034a15ddf0cb31fbe9612a5</p><p style="margin-top:10px">Explored traditional machine learning, generative AI models, GPT architecture, hallucinations, and mitigation methods.</p></article>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="wrap contact-row">
+    <div><div class="kicker" style="color:#a9c9e2">07 / Contact</div><h2>Let’s connect.</h2><p>For professional opportunities, conversations about accounting and finance, or questions about my projects, feel free to reach out.</p>
+      <p><strong>Email:</strong> <a href="mailto:amjadchowdhury12@gmail.com">amjadchowdhury12@gmail.com</a><br>
+      <strong>Phone:</strong> <a href="tel:+12675309248">267-530-9248</a></p></div>
+    <div class="hero-actions">
+      <a class="btn btn-light" href="mailto:amjadchowdhury12@gmail.com">Email me</a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/amjad-chowdhury-203111294/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Amjad Chowdhury</span><span>Philadelphia, Pennsylvania · <a href="mailto:amjadchowdhury12@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/amjad-chowdhury-203111294/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span></div></footer>
+</body>
+</html>
