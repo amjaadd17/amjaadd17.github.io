@@ -52,6 +52,9 @@ h2{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.045em;line-height:1.12;colo
 .role h3,.project h3{margin:0;color:var(--navy);font-size:1.15rem}
 .role .company{font-weight:700;color:var(--blue);margin-top:3px}
 .role .meta{color:var(--muted);font-size:.88rem;text-align:right}
+.position-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:14px}
+.position-head strong{color:var(--navy)}
+.position-head span{color:var(--muted);font-size:.88rem}
 ul.clean{padding-left:19px;margin:15px 0 0;color:#536477}
 ul.clean li{margin:7px 0;padding-left:3px}
 .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
@@ -84,6 +87,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  .project-grid,.skills-grid,.cert-grid{grid-template-columns:1fr}
  .role{grid-template-columns:1fr}
  .role .meta{text-align:left}
+ .position-head{flex-wrap:wrap;gap:4px}
 }
 </style>
 </head>
@@ -106,7 +110,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <p>Accounting graduate from Temple University’s Fox School of Business with experience supporting financial recordkeeping, payroll coordination, Excel-based financial modeling, and AI model evaluation.</p>
       <div class="hero-actions">
         <a class="btn btn-light" href="#projects">Explore my work</a>
-        <a class="btn btn-outline" href="Amjad-Chowdhury-Resume.pdf" download>Download resume</a>
+        <a class="btn btn-outline" href="resume.pdf" download>Download resume</a>
       </div>
     </div>
     <aside class="hero-card">
@@ -140,20 +144,41 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="section-head"><div class="kicker">02 / Experience</div><h2>Professional experience</h2><p class="lead">Experience across accounting support, business operations, and AI quality evaluation.</p></div>
     <div class="timeline">
       <article class="role">
-        <div><h3>AI Model Evaluation Specialist</h3><div class="company">Handshake AI</div><ul class="clean">
-          <li>Evaluated and ranked AI model outputs across multiple task formats to assess accuracy, clarity, and adherence to instructions.</li>
-          <li>Applied structured quality rubrics and provided detailed written feedback to evaluate model responses across diverse data formats.</li>
-          <li>Conducted multi-format data annotation and quality assurance checks to support AI model training and improve output quality.</li>
-        </ul></div>
+        <div>
+          <h3>AI Model Evaluation Specialist</h3>
+          <div class="company">Handshake AI</div>
+          <ul class="clean">
+            <li>Evaluated and ranked AI model outputs across multiple task formats to assess accuracy, clarity, and adherence to instructions.</li>
+            <li>Applied structured quality rubrics and provided detailed written feedback to evaluate model responses across diverse data formats.</li>
+            <li>Conducted multi-format data annotation and quality assurance checks to support AI model training and improve output quality.</li>
+          </ul>
+        </div>
         <div class="meta">Remote<br>Jul 2026 – Nov 2026</div>
       </article>
+
       <article class="role">
-        <div><h3>Accounting Assistant & Shift Supervisor</h3><div class="company">Al-Sham Restaurant</div><ul class="clean">
-          <li>Recorded and tracked daily restaurant sales transactions, including cash and credit card payments, while maintaining organized and accurate financial records.</li>
-          <li>Managed weekly employee payments, maintained payment records, and coordinated payroll activities to support timely and accurate compensation.</li>
-          <li>Supervised staff throughout assigned shifts, coordinated daily responsibilities, and supported restaurant operations to maintain smooth workflow.</li>
-        </ul></div>
-        <div class="meta">Philadelphia, PA<br>Feb 2020 – Apr 2026</div>
+        <div>
+          <h3>Al-Sham Restaurant</h3>
+          <div class="company">Philadelphia, PA</div>
+
+          <div class="position-head">
+            <strong>Accounting Assistant</strong>
+            <span>Feb 2024 – Apr 2026</span>
+          </div>
+          <ul class="clean">
+            <li>Recorded and tracked daily restaurant sales transactions, including cash and credit card payments, while maintaining organized and accurate financial records.</li>
+            <li>Managed weekly employee payments, maintained payment records, and coordinated payroll activities to support timely and accurate compensation.</li>
+          </ul>
+
+          <div class="position-head">
+            <strong>Shift Supervisor</strong>
+            <span>Feb 2020 – Feb 2024</span>
+          </div>
+          <ul class="clean">
+            <li>Supervised staff throughout assigned shifts, coordinated daily responsibilities, and supported restaurant operations to maintain smooth workflow.</li>
+          </ul>
+        </div>
+        <div class="meta">Feb 2020 – Apr 2026<br>Two Positions</div>
       </article>
     </div>
   </div>
